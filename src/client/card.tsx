@@ -16,6 +16,9 @@
  * `useProxyRouterSection`)。
  */
 import { useCallback, useEffect, useState } from 'react'
+// React 19 的 @types/react 移除了全局 JSX 命名空间;JSX 类型从 react 模块导入
+// (客户端运行时的 React 自 dsh 0.2.3-alpha.2 起是 19.3)。
+import type { JSX } from 'react'
 import {
   SettingsForm,
   SettingsFormModel,
